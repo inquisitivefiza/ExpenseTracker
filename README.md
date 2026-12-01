@@ -3,8 +3,8 @@
 A simple, fast Android app to log daily expenses and see your total spending at a glance. Built with a clean Material 3 dark UI.
 
 <p align="center">
-  <img src="screenshots/home.jpeg" width="250" alt="Home screen" />
-  <img src="screenshots/expense.jpeg" width="250" alt="Add expense screen" />
+  <img src="home.jpeg" width="250" alt="Home screen" />
+  <img src="expense.jpeg" width="250" alt="Add expense screen" />
 </p>
 
 ---
